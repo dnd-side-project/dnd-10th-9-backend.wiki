@@ -7,4 +7,5 @@
 
 ## Architecture
 
-![image](https://github.com/dnd-side-project/dnd-10th-9-backend/assets/85877080/3c1ef6e7-b4d2-4bcb-9bb7-b807823bc074)
+![image](https://github.com/dnd-side-project/dnd-10th-9-backend/assets/85877080/69ba7a88-998a-44c5-adc9-6eedf5fa55aa)
+
