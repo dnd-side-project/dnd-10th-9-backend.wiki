@@ -1,4 +1,6 @@
-설명
+## DND 10기 Back-End Project
 
-링크
-- 
+|Category|URL|
+|---|---|
+|CodingConvention|[링크](https://github.com/dnd-side-project/dnd-10th-9-backend/wiki/Coding-Convention)|
+|CommitConvention|[링크](https://github.com/dnd-side-project/dnd-10th-9-backend/wiki/Commit-Convention)|
