@@ -1,9 +1,9 @@
 ## Stack
 
 ### 1. Back-end
-- Java v21, Spring Boot v3.2.2, Spring MVC, JPA, Spring Data JPA, Querydsl, Junit5, Mockito, Gradle, Swagger
+- Java v21, Spring Boot v3.2.2, JPA, Querydsl, Junit5, Mockito, Gradle, Swagger
 ### 2. DevOps
-- AWS - EC2, MySQL, Redis, Github Actions, Docker, Nginx
+- AWS EC2, MySQL, Redis, Github Actions, Docker, Nginx
 
 ## Architecture
 
