@@ -7,8 +7,5 @@
 
 ## Architecture
 
-![캡처](https://github.com/dnd-side-project/dnd-10th-9-backend/assets/85877080/fc858ac4-748c-410b-afbf-d3a768fde39a)
-
-
-
+![캡처](https://github.com/dnd-side-project/dnd-10th-9-backend/assets/85877080/e40064af-c19d-4edd-9f0c-f29f3f3206d5)
 
